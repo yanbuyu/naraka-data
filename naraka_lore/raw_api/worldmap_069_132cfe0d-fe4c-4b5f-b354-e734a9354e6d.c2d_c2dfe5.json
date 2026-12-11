@@ -1,0 +1,40 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/13/132cfe0d-fe4c-4b5f-b354-e734a9354e6d.c2dfe.json",
+  "captured_at": "2026-12-11T18:32:43",
+  "data": [
+    1,
+    0,
+    0,
+    [
+      [
+        "cc.TTFFont",
+        [
+          "_name",
+          "_native"
+        ],
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        "hover",
+        "hover.ttf"
+      ],
+      -1
+    ],
+    0,
+    0,
+    [],
+    [],
+    []
+  ]
+}

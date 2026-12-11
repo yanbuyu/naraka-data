@@ -1,0 +1,808 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/04/04c68eae3.817d2.json",
+  "captured_at": "2026-12-11T18:32:43",
+  "data": [
+    1,
+    [
+      "25gaL5nXhE/Yj0Yb8etUoY@6c48a",
+      "9bB9juXo5JhJOqoxlj0pw8@6c48a",
+      "fdxQedaQRNerHdYuq4d/+i"
+    ],
+    [
+      "mainTexture",
+      "noiseMap",
+      "_effectAsset"
+    ],
+    [
+      [
+        "cc.Material",
+        [
+          "_name",
+          "_states",
+          "_defines",
+          "_props"
+        ],
+        0,
+        12
+      ],
+      [
+        "cc.EffectAsset",
+        [
+          "_name",
+          "shaders",
+          "techniques"
+        ],
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        [
+          [
+            0,
+            "matCloudDrift",
+            [
+              {
+                "rasterizerState": {},
+                "depthStencilState": {},
+                "blendState": {
+                  "targets": [
+                    {}
+                  ]
+                }
+              }
+            ],
+            [
+              {}
+            ],
+            [
+              [
+                [
+                  {
+                    "uOpacity": 0.75
+                  },
+                  "mainTexture",
+                  6,
+                  0,
+                  "noiseMap",
+                  6,
+                  1
+                ]
+              ],
+              11
+            ]
+          ]
+        ],
+        0,
+        0,
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            "../resources/effects/cloudDrift",
+            [
+              {
+                "hash": 719427379,
+                "name": "../resources/effects/cloudDrift|cloud-vs:vert|cloud-fs:frag",
+                "blocks": [
+                  {
+                    "name": "ALPHA_TEST_DATA",
+                    "stageFlags": 16,
+                    "binding": 0,
+                    "members": [
+                      {
+                        "name": "alphaThreshold",
+                        "type": 13,
+                        "count": 1
+                      }
+                    ],
+                    "defines": [
+                      "USE_ALPHA_TEST"
+                    ]
+                  },
+                  {
+                    "name": "DriftParams",
+                    "stageFlags": 16,
+                    "binding": 1,
+                    "members": [
+                      {
+                        "name": "uTime",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uOpacity",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uSeed",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarp",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarpScale",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uErode",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uErodeSoft",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uErodeScale",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarpScroll",
+                        "type": 14,
+                        "count": 1
+                      },
+                      {
+                        "name": "uErodeScroll",
+                        "type": 14,
+                        "count": 1
+                      },
+                      {
+                        "name": "uColor",
+                        "type": 16,
+                        "count": 1
+                      }
+                    ],
+                    "defines": []
+                  }
+                ],
+                "samplerTextures": [
+                  {
+                    "name": "mainTexture",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 2,
+                    "defines": []
+                  },
+                  {
+                    "name": "noiseMap",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 3,
+                    "defines": []
+                  }
+                ],
+                "samplers": [],
+                "textures": [],
+                "buffers": [],
+                "images": [],
+                "subpassInputs": [],
+                "attributes": [
+                  {
+                    "name": "a_position",
+                    "format": 32,
+                    "location": 0,
+                    "defines": []
+                  },
+                  {
+                    "name": "a_texCoord",
+                    "format": 21,
+                    "location": 1,
+                    "defines": []
+                  }
+                ],
+                "fragColors": [
+                  {
+                    "name": "cc_FragColor",
+                    "typename": "vec4",
+                    "type": 16,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "location": 0,
+                    "defines": []
+                  }
+                ],
+                "descriptors": [
+                  {
+                    "rate": 0,
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "local"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matWorld",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matWorldIT",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_lightingMapUVParam",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_localShadowBias",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 1,
+                    "blocks": [
+                      {
+                        "name": "ALPHA_TEST_DATA",
+                        "stageFlags": 16,
+                        "binding": 0,
+                        "members": [
+                          {
+                            "name": "alphaThreshold",
+                            "type": 13,
+                            "count": 1
+                          }
+                        ],
+                        "defines": [
+                          "USE_ALPHA_TEST"
+                        ]
+                      },
+                      {
+                        "name": "DriftParams",
+                        "stageFlags": 16,
+                        "binding": 1,
+                        "members": [
+                          {
+                            "name": "uTime",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uOpacity",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uSeed",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarp",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarpScale",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uErode",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uErodeSoft",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uErodeScale",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarpScroll",
+                            "type": 14,
+                            "count": 1
+                          },
+                          {
+                            "name": "uErodeScroll",
+                            "type": 14,
+                            "count": 1
+                          },
+                          {
+                            "name": "uColor",
+                            "type": 16,
+                            "count": 1
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [
+                      {
+                        "name": "mainTexture",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 2,
+                        "defines": []
+                      },
+                      {
+                        "name": "noiseMap",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 3,
+                        "defines": []
+                      }
+                    ],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 2,
+                    "blocks": [],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 3,
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_time",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_screenSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nativeSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_probeInfo",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_debug_view_mode",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matView",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_cameraPos",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_surfaceTransform",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_screenScale",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_exposure",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitDir",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientSky",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientGround",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogBase",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogAdd",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nearFar",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_viewPort",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  }
+                ],
+                "glsl3": {
+                  "vert": "\nprecision highp float;\nlayout(std140) uniform CCGlobal {\n  highp   vec4 cc_time;\n  mediump vec4 cc_screenSize;\n  mediump vec4 cc_nativeSize;\n  mediump vec4 cc_probeInfo;\n  mediump vec4 cc_debug_view_mode;\n};\nlayout(std140) uniform CCCamera {\n  highp   mat4 cc_matView;\n  highp   mat4 cc_matViewInv;\n  highp   mat4 cc_matProj;\n  highp   mat4 cc_matProjInv;\n  highp   mat4 cc_matViewProj;\n  highp   mat4 cc_matViewProjInv;\n  highp   vec4 cc_cameraPos;\n  mediump vec4 cc_surfaceTransform;\n  mediump vec4 cc_screenScale;\n  mediump vec4 cc_exposure;\n  mediump vec4 cc_mainLitDir;\n  mediump vec4 cc_mainLitColor;\n  mediump vec4 cc_ambientSky;\n  mediump vec4 cc_ambientGround;\n  mediump vec4 cc_fogColor;\n  mediump vec4 cc_fogBase;\n  mediump vec4 cc_fogAdd;\n  mediump vec4 cc_nearFar;\n  mediump vec4 cc_viewPort;\n};\nlayout(std140) uniform CCLocal {\n  highp mat4 cc_matWorld;\n  highp mat4 cc_matWorldIT;\n  highp vec4 cc_lightingMapUVParam;\n  highp vec4 cc_localShadowBias;\n  highp vec4 cc_reflectionProbeData1;\n  highp vec4 cc_reflectionProbeData2;\n  highp vec4 cc_reflectionProbeBlendData1;\n  highp vec4 cc_reflectionProbeBlendData2;\n};\nin vec3 a_position;\nin vec2 a_texCoord;\nout vec2 v_uv;\nvec4 vert () {\n  vec4 pos = vec4(a_position, 1.0);\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * pos);\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n  layout(std140) uniform ALPHA_TEST_DATA {\n    float alphaThreshold;\n  };\n#endif\nin vec2 v_uv;\nuniform sampler2D mainTexture;\nuniform sampler2D noiseMap;\nlayout(std140) uniform DriftParams {\n  float uTime;\n  float uOpacity;\n  float uSeed;\n  float uWarp;\n  float uWarpScale;\n  float uErode;\n  float uErodeSoft;\n  float uErodeScale;\n  vec2  uWarpScroll;\n  vec2  uErodeScroll;\n  vec4  uColor;\n};\nvec4 frag () {\n  vec2  seedOff  = vec2(uSeed * 0.137, uSeed * 0.239);\n  float speedVar = 0.8 + 0.4 * fract(uSeed * 0.617);\n  vec2 warpUV = v_uv * uWarpScale + uWarpScroll * uTime * speedVar + seedOff;\n  vec2 nw = texture(noiseMap, warpUV).rg;\n  vec2 warp = (nw - 0.5) * 2.0 * uWarp;\n  vec2 uv = v_uv + warp;\n  float shape = texture(mainTexture, uv).r;\n  vec2 eroUV = v_uv * (uWarpScale * uErodeScale) + uErodeScroll * uTime * speedVar + seedOff.yx;\n  float ero = texture(noiseMap, eroUV).r;\n  float thr = uErode * ero;\n  float a = shape;\n  a *= smoothstep(thr, thr + uErodeSoft, a);\n  vec4 col = vec4(uColor.rgb * 1.2, 1.0);\n  col.a = a * uOpacity * uColor.a;\n  col.rgb *= col.a;\n  return col;\n}\nlayout(location = 0) out vec4 cc_FragColor;\nvoid main() { cc_FragColor = frag(); }"
+                },
+                "glsl1": {
+                  "vert": "\nprecision highp float;\nuniform highp mat4 cc_matViewProj;\nuniform highp mat4 cc_matWorld;\nattribute vec3 a_position;\nattribute vec2 a_texCoord;\nvarying vec2 v_uv;\nvec4 vert () {\n  vec4 pos = vec4(a_position, 1.0);\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * pos);\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n#endif\nvarying vec2 v_uv;\nuniform sampler2D mainTexture;\nuniform sampler2D noiseMap;\n  uniform float uTime;\n  uniform float uOpacity;\n  uniform float uSeed;\n  uniform float uWarp;\n  uniform float uWarpScale;\n  uniform float uErode;\n  uniform float uErodeSoft;\n  uniform float uErodeScale;\n  uniform vec2 uWarpScroll;\n  uniform vec2 uErodeScroll;\n  uniform vec4 uColor;\nvec4 frag () {\n  vec2  seedOff  = vec2(uSeed * 0.137, uSeed * 0.239);\n  float speedVar = 0.8 + 0.4 * fract(uSeed * 0.617);\n  vec2 warpUV = v_uv * uWarpScale + uWarpScroll * uTime * speedVar + seedOff;\n  vec2 nw = texture2D(noiseMap, warpUV).rg;\n  vec2 warp = (nw - 0.5) * 2.0 * uWarp;\n  vec2 uv = v_uv + warp;\n  float shape = texture2D(mainTexture, uv).r;\n  vec2 eroUV = v_uv * (uWarpScale * uErodeScale) + uErodeScroll * uTime * speedVar + seedOff.yx;\n  float ero = texture2D(noiseMap, eroUV).r;\n  float thr = uErode * ero;\n  float a = shape;\n  a *= smoothstep(thr, thr + uErodeSoft, a);\n  vec4 col = vec4(uColor.rgb * 1.2, 1.0);\n  col.a = a * uOpacity * uColor.a;\n  col.rgb *= col.a;\n  return col;\n}\nvoid main() { gl_FragColor = frag(); }"
+                },
+                "builtins": {
+                  "globals": {
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "locals": {
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "statistics": {
+                    "CC_EFFECT_USED_VERTEX_UNIFORM_VECTORS": 56,
+                    "CC_EFFECT_USED_FRAGMENT_UNIFORM_VECTORS": 12
+                  }
+                },
+                "defines": [
+                  {
+                    "name": "USE_ALPHA_TEST",
+                    "type": "boolean"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "passes": [
+                  {
+                    "program": "../resources/effects/cloudDrift|cloud-vs:vert|cloud-fs:frag",
+                    "blendState": {
+                      "targets": [
+                        {
+                          "blend": true,
+                          "blendSrc": 1,
+                          "blendDst": 4,
+                          "blendSrcAlpha": 1,
+                          "blendDstAlpha": 4
+                        }
+                      ]
+                    },
+                    "rasterizerState": {
+                      "cullMode": 0
+                    },
+                    "depthStencilState": {
+                      "depthTest": false,
+                      "depthWrite": false
+                    },
+                    "properties": {
+                      "mainTexture": {
+                        "value": "white",
+                        "type": 28
+                      },
+                      "noiseMap": {
+                        "value": "black",
+                        "type": 28
+                      },
+                      "uTime": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uOpacity": {
+                        "type": 13,
+                        "value": [
+                          0.9
+                        ]
+                      },
+                      "uSeed": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uWarp": {
+                        "type": 13,
+                        "value": [
+                          0.045
+                        ]
+                      },
+                      "uWarpScale": {
+                        "type": 13,
+                        "value": [
+                          1.2
+                        ]
+                      },
+                      "uWarpScroll": {
+                        "type": 14,
+                        "value": [
+                          0.03,
+                          0.02
+                        ]
+                      },
+                      "uErode": {
+                        "type": 13,
+                        "value": [
+                          0.9
+                        ]
+                      },
+                      "uErodeSoft": {
+                        "type": 13,
+                        "value": [
+                          0.6
+                        ]
+                      },
+                      "uErodeScale": {
+                        "type": 13,
+                        "value": [
+                          2.8
+                        ]
+                      },
+                      "uErodeScroll": {
+                        "type": 14,
+                        "value": [
+                          0.05,
+                          0.04
+                        ]
+                      },
+                      "uColor": {
+                        "type": 16,
+                        "value": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          ]
+        ],
+        0,
+        0,
+        [],
+        [],
+        []
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/07/07f843e85.db289.json",
+  "captured_at": "2026-12-11T18:32:37",
+  "data": [
+    1,
+    [
+      "f9BgT2DM5HFImxjIMKQGqe@6c48a",
+      "1blJ6+n7lEvpWWZ9MfVlF9@6c48a",
+      "9bB9juXo5JhJOqoxlj0pw8@6c48a",
+      "898DG1wsNJM4fRMMe7/nBY"
+    ],
+    [
+      "mainTexture",
+      "uRegionMap",
+      "uNoiseMap",
+      "_effectAsset"
+    ],
+    [
+      [
+        "cc.EffectAsset",
+        [
+          "_name",
+          "shaders",
+          "techniques"
+        ],
+        0
+      ],
+      [
+        "cc.Material",
+        [
+          "_name",
+          "_states",
+          "_defines",
+          "_props"
+        ],
+        0,
+        12
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        [
+          [
+            0,
+            "../resources/effects/region_highlight",
+            [
+              {
+                "hash": 2288323734,
+                "name": "../resources/effects/region_highlight|rhVS:vert|rhFS:frag",
+                "blocks": [
+                  {
+                    "name": "ALPHA_TEST_DATA",
+                    "stageFlags": 16,
+                    "binding": 0,
+                    "members": [
+                      {
+                        "name": "alphaThreshold",
+                        "type": 13,
+                        "count": 1
+                      }
+                    ],
+                    "defines": [
+                      "USE_ALPHA_TEST"
+                    ]
+                  },
+                  {
+                    "name": "RegionParams",
+                    "stageFlags": 16,
+                    "binding": 1,
+                    "members": [
+                      {
+                        "name": "uBright0",
+                        "type": 16,
+                        "count": 1
+                      },
+                      {
+                        "name": "uBright1",
+                        "type": 16,
+                        "count": 1
+                      },
+                      {
+                        "name": "uBright2",
+                        "type": 16,
+                        "count": 1
+                      },
+                      {
+                        "name": "uEdgeWidth",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uEdgeFade",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWaterSpeed",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWaterDistort",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWaterShimmer",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uTime",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uSimpleMode",
+                        "type": 13,
+                        "count": 1
+                      }
+                    ],
+                    "defines": []
+                  }
+                ],
+                "samplerTextures": [
+                  {
+                    "name": "mainTexture",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 2,
+                    "defines": []
+                  },
+                  {
+                    "name": "uRegionMap",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 3,
+                    "defines": []
+                  },
+                  {
+                    "name": "uNoiseMap",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 4,
+                    "defines": []
+                  }
+                ],
+                "samplers": [],
+                "textures": [],
+                "buffers": [],
+                "images": [],
+                "subpassInputs": [],
+                "attributes": [
+                  {
+                    "name": "a_position",
+                    "format": 32,
+                    "location": 0,
+                    "defines": []
+                  },
+                  {
+                    "name": "a_texCoord",
+                    "format": 21,
+                    "location": 1,
+                    "defines": []
+                  }
+                ],
+                "fragColors": [
+                  {
+                    "name": "cc_FragColor",
+                    "typename": "vec4",
+                    "type": 16,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "location": 0,
+                    "defines": []
+                  }
+                ],
+                "descriptors": [
+                  {
+                    "rate": 0,
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "local"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matWorld",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matWorldIT",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_lightingMapUVParam",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_localShadowBias",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 1,
+                    "blocks": [
+                      {
+                        "name": "ALPHA_TEST_DATA",
+                        "stageFlags": 16,
+                        "binding": 0,
+                        "members": [
+                          {
+                            "name": "alphaThreshold",
+                            "type": 13,
+                            "count": 1
+                          }
+                        ],
+                        "defines": [
+                          "USE_ALPHA_TEST"
+                        ]
+                      },
+                      {
+                        "name": "RegionParams",
+                        "stageFlags": 16,
+                        "binding": 1,
+                        "members": [
+                          {
+                            "name": "uBright0",
+                            "type": 16,
+                            "count": 1
+                          },
+                          {
+                            "name": "uBright1",
+                            "type": 16,
+                            "count": 1
+                          },
+                          {
+                            "name": "uBright2",
+                            "type": 16,
+                            "count": 1
+                          },
+                          {
+                            "name": "uEdgeWidth",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uEdgeFade",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWaterSpeed",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWaterDistort",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWaterShimmer",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uTime",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uSimpleMode",
+                            "type": 13,
+                            "count": 1
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [
+                      {
+                        "name": "mainTexture",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 2,
+                        "defines": []
+                      },
+                      {
+                        "name": "uRegionMap",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 3,
+                        "defines": []
+                      },
+                      {
+                        "name": "uNoiseMap",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 4,
+                        "defines": []
+                      }
+                    ],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 2,
+                    "blocks": [],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 3,
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_time",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_screenSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nativeSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_probeInfo",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_debug_view_mode",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matView",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_cameraPos",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_surfaceTransform",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_screenScale",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_exposure",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitDir",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientSky",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientGround",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogBase",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogAdd",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nearFar",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_viewPort",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  }
+                ],
+                "glsl3": {
+                  "vert": "\nprecision highp float;\nlayout(std140) uniform CCGlobal {\n  highp   vec4 cc_time;\n  mediump vec4 cc_screenSize;\n  mediump vec4 cc_nativeSize;\n  mediump vec4 cc_probeInfo;\n  mediump vec4 cc_debug_view_mode;\n};\nlayout(std140) uniform CCCamera {\n  highp   mat4 cc_matView;\n  highp   mat4 cc_matViewInv;\n  highp   mat4 cc_matProj;\n  highp   mat4 cc_matProjInv;\n  highp   mat4 cc_matViewProj;\n  highp   mat4 cc_matViewProjInv;\n  highp   vec4 cc_cameraPos;\n  mediump vec4 cc_surfaceTransform;\n  mediump vec4 cc_screenScale;\n  mediump vec4 cc_exposure;\n  mediump vec4 cc_mainLitDir;\n  mediump vec4 cc_mainLitColor;\n  mediump vec4 cc_ambientSky;\n  mediump vec4 cc_ambientGround;\n  mediump vec4 cc_fogColor;\n  mediump vec4 cc_fogBase;\n  mediump vec4 cc_fogAdd;\n  mediump vec4 cc_nearFar;\n  mediump vec4 cc_viewPort;\n};\nlayout(std140) uniform CCLocal {\n  highp mat4 cc_matWorld;\n  highp mat4 cc_matWorldIT;\n  highp vec4 cc_lightingMapUVParam;\n  highp vec4 cc_localShadowBias;\n  highp vec4 cc_reflectionProbeData1;\n  highp vec4 cc_reflectionProbeData2;\n  highp vec4 cc_reflectionProbeBlendData1;\n  highp vec4 cc_reflectionProbeBlendData2;\n};\nin vec3 a_position;\nin vec2 a_texCoord;\nout vec2 v_uv;\nvec4 vert () {\n  vec4 pos = vec4(a_position, 1.0);\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * pos);\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n  layout(std140) uniform ALPHA_TEST_DATA {\n    float alphaThreshold;\n  };\n#endif\nin vec2 v_uv;\nuniform sampler2D mainTexture;\nuniform sampler2D uRegionMap;\nuniform sampler2D uNoiseMap;\nlayout(std140) uniform RegionParams {\n  vec4 uBright0;\n  vec4 uBright1;\n  vec4 uBright2;\n  float uEdgeWidth;\n  float uEdgeFade;\n  float uWaterSpeed;\n  float uWaterDistort;\n  float uWaterShimmer;\n  float uTime;\n  float uSimpleMode;\n};\nfloat quantize(float r) {\n  if (r < 40.0)  return 0.0;\n  if (r < 80.0)  return 1.0;\n  if (r < 110.0) return 2.0;\n  if (r < 140.0) return 3.0;\n  if (r < 160.0) return 4.0;\n  if (r < 190.0) return 5.0;\n  if (r < 210.0) return 6.0;\n  if (r < 240.0) return 7.0;\n  return 8.0;\n}\nfloat brightFor(int rid) {\n  if (rid <= 0) return uBright0.x;\n  if (rid == 1) return uBright0.y;\n  if (rid == 2) return uBright0.z;\n  if (rid == 3) return uBright0.w;\n  if (rid == 4) return uBright1.x;\n  if (rid == 5) return uBright1.y;\n  if (rid == 6) return uBright1.z;\n  if (rid == 7) return uBright1.w;\n  return uBright2.x;\n}\nvec4 frag () {\n  float edgeDist = min(min(v_uv.x, 1.0 - v_uv.x), min(v_uv.y, 1.0 - v_uv.y));\n  float fade = smoothstep(0.0, uEdgeFade, edgeDist);\n  float offset = uEdgeWidth / 2560.0;\n  float mulSum = 0.0;\n  float waterMask = 0.0;\n  if (uSimpleMode > 0.5) {\n    float r = quantize(texture(uRegionMap, v_uv).r * 255.0);\n    mulSum = brightFor(int(r + 0.5));\n    waterMask = (r < 0.5) ? 1.0 : 0.0;\n  } else {\n    for (int dx = -1; dx <= 1; dx++) {\n    for (int dy = -1; dy <= 1; dy++) {\n      float r = quantize(texture(uRegionMap, v_uv + vec2(float(dx) * offset, float(dy) * offset)).r * 255.0);\n      mulSum += brightFor(int(r + 0.5));\n      if (r < 0.5) waterMask += 1.0;\n    }}\n  }\n  float mul = mulSum / (uSimpleMode > 0.5 ? 1.0 : 9.0);\n  waterMask /= (uSimpleMode > 0.5 ? 1.0 : 9.0);\n  vec2 sampleUV = v_uv;\n  float shimmer = 0.0;\n  if (waterMask > 0.01 && uSimpleMode < 0.5) {\n    float t = uTime * uWaterSpeed;\n    vec2 noiseUV1 = v_uv * 2.0 + vec2(-t, -t * 0.7);\n    vec2 noiseUV2 = v_uv * 3.0 + vec2(t * 0.6, -t * 0.4);\n    vec2 n1 = texture(uNoiseMap, noiseUV1).rg - 0.5;\n    vec2 n2 = texture(uNoiseMap, noiseUV2).rg - 0.5;\n    vec2 wave = n1 + n2;\n    vec2 distortion = wave * uWaterDistort * waterMask;\n    sampleUV += distortion;\n    float tSlow = uTime * uWaterSpeed * 0.2;\n    vec2 shimmerUV = v_uv * 0.8 + vec2(-tSlow, -tSlow * 0.4);\n    float shimmerNoise = texture(uNoiseMap, shimmerUV).b;\n    float spatialFade = clamp(1.0 - (v_uv.x + v_uv.y) * 0.75, 0.0, 1.0);\n    shimmer = smoothstep(0.78, 0.92, shimmerNoise) * spatialFade * uWaterShimmer * waterMask;\n  }\n  vec4 baseColor = texture(mainTexture, sampleUV);\n  vec3 rgb = baseColor.rgb * mul + shimmer;\n  rgb = mix(vec3(0.0), rgb, fade);\n  return vec4(rgb, baseColor.a);\n}\nlayout(location = 0) out vec4 cc_FragColor;\nvoid main() { cc_FragColor = frag(); }"
+                },
+                "glsl1": {
+                  "vert": "\nprecision highp float;\nuniform highp mat4 cc_matViewProj;\nuniform highp mat4 cc_matWorld;\nattribute vec3 a_position;\nattribute vec2 a_texCoord;\nvarying vec2 v_uv;\nvec4 vert () {\n  vec4 pos = vec4(a_position, 1.0);\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * pos);\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n#endif\nvarying vec2 v_uv;\nuniform sampler2D mainTexture;\nuniform sampler2D uRegionMap;\nuniform sampler2D uNoiseMap;\n   uniform vec4 uBright0;\n   uniform vec4 uBright1;\n   uniform vec4 uBright2;\n   uniform float uEdgeWidth;\n   uniform float uEdgeFade;\n   uniform float uWaterSpeed;\n   uniform float uWaterDistort;\n   uniform float uWaterShimmer;\n   uniform float uTime;\n   uniform float uSimpleMode;\nfloat quantize(float r) {\n  if (r < 40.0)  return 0.0;\n  if (r < 80.0)  return 1.0;\n  if (r < 110.0) return 2.0;\n  if (r < 140.0) return 3.0;\n  if (r < 160.0) return 4.0;\n  if (r < 190.0) return 5.0;\n  if (r < 210.0) return 6.0;\n  if (r < 240.0) return 7.0;\n  return 8.0;\n}\nfloat brightFor(int rid) {\n  if (rid <= 0) return uBright0.x;\n  if (rid == 1) return uBright0.y;\n  if (rid == 2) return uBright0.z;\n  if (rid == 3) return uBright0.w;\n  if (rid == 4) return uBright1.x;\n  if (rid == 5) return uBright1.y;\n  if (rid == 6) return uBright1.z;\n  if (rid == 7) return uBright1.w;\n  return uBright2.x;\n}\nvec4 frag () {\n  float edgeDist = min(min(v_uv.x, 1.0 - v_uv.x), min(v_uv.y, 1.0 - v_uv.y));\n  float fade = smoothstep(0.0, uEdgeFade, edgeDist);\n  float offset = uEdgeWidth / 2560.0;\n  float mulSum = 0.0;\n  float waterMask = 0.0;\n  if (uSimpleMode > 0.5) {\n    float r = quantize(texture2D(uRegionMap, v_uv).r * 255.0);\n    mulSum = brightFor(int(r + 0.5));\n    waterMask = (r < 0.5) ? 1.0 : 0.0;\n  } else {\n    for (int dx = -1; dx <= 1; dx++) {\n    for (int dy = -1; dy <= 1; dy++) {\n      float r = quantize(texture2D(uRegionMap, v_uv + vec2(float(dx) * offset, float(dy) * offset)).r * 255.0);\n      mulSum += brightFor(int(r + 0.5));\n      if (r < 0.5) waterMask += 1.0;\n    }}\n  }\n  float mul = mulSum / (uSimpleMode > 0.5 ? 1.0 : 9.0);\n  waterMask /= (uSimpleMode > 0.5 ? 1.0 : 9.0);\n  vec2 sampleUV = v_uv;\n  float shimmer = 0.0;\n  if (waterMask > 0.01 && uSimpleMode < 0.5) {\n    float t = uTime * uWaterSpeed;\n    vec2 noiseUV1 = v_uv * 2.0 + vec2(-t, -t * 0.7);\n    vec2 noiseUV2 = v_uv * 3.0 + vec2(t * 0.6, -t * 0.4);\n    vec2 n1 = texture2D(uNoiseMap, noiseUV1).rg - 0.5;\n    vec2 n2 = texture2D(uNoiseMap, noiseUV2).rg - 0.5;\n    vec2 wave = n1 + n2;\n    vec2 distortion = wave * uWaterDistort * waterMask;\n    sampleUV += distortion;\n    float tSlow = uTime * uWaterSpeed * 0.2;\n    vec2 shimmerUV = v_uv * 0.8 + vec2(-tSlow, -tSlow * 0.4);\n    float shimmerNoise = texture2D(uNoiseMap, shimmerUV).b;\n    float spatialFade = clamp(1.0 - (v_uv.x + v_uv.y) * 0.75, 0.0, 1.0);\n    shimmer = smoothstep(0.78, 0.92, shimmerNoise) * spatialFade * uWaterShimmer * waterMask;\n  }\n  vec4 baseColor = texture2D(mainTexture, sampleUV);\n  vec3 rgb = baseColor.rgb * mul + shimmer;\n  rgb = mix(vec3(0.0), rgb, fade);\n  return vec4(rgb, baseColor.a);\n}\nvoid main() { gl_FragColor = frag(); }"
+                },
+                "builtins": {
+                  "globals": {
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "locals": {
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "statistics": {
+                    "CC_EFFECT_USED_VERTEX_UNIFORM_VECTORS": 56,
+                    "CC_EFFECT_USED_FRAGMENT_UNIFORM_VECTORS": 11
+                  }
+                },
+                "defines": [
+                  {
+                    "name": "USE_ALPHA_TEST",
+                    "type": "boolean"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "passes": [
+                  {
+                    "program": "../resources/effects/region_highlight|rhVS:vert|rhFS:frag",
+                    "blendState": {
+                      "targets": [
+                        {
+                          "blend": true,
+                          "blendSrc": 1,
+                          "blendDst": 4,
+                          "blendSrcAlpha": 1,
+                          "blendDstAlpha": 4
+                        }
+                      ]
+                    },
+                    "rasterizerState": {
+                      "cullMode": 0
+                    },
+                    "depthStencilState": {
+                      "depthTest": true,
+                      "depthWrite": false
+                    },
+                    "properties": {
+                      "mainTexture": {
+                        "value": "white",
+                        "type": 28
+                      },
+                      "uRegionMap": {
+                        "value": "black",
+                        "type": 28
+                      },
+                      "uNoiseMap": {
+                        "value": "grey",
+                        "type": 28
+                      },
+                      "uBright0": {
+                        "type": 16,
+                        "value": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "uBright1": {
+                        "type": 16,
+                        "value": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "uBright2": {
+                        "type": 16,
+                        "value": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "uEdgeWidth": {
+                        "type": 13,
+                        "value": [
+                          6
+                        ]
+                      },
+                      "uEdgeFade": {
+                        "type": 13,
+                        "value": [
+                          0.02
+                        ]
+                      },
+                      "uWaterSpeed": {
+                        "type": 13,
+                        "value": [
+                          0.015
+                        ]
+                      },
+                      "uWaterDistort": {
+                        "type": 13,
+                        "value": [
+                          0.015
+                        ]
+                      },
+                      "uWaterShimmer": {
+                        "type": 13,
+                        "value": [
+                          0.03
+                        ]
+                      },
+                      "uTime": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uSimpleMode": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          ]
+        ],
+        0,
+        0,
+        [],
+        [],
+        []
+      ],
+      [
+        [
+          [
+            1,
+            "matRegionHighlight",
+            [
+              {
+                "rasterizerState": {},
+                "depthStencilState": {},
+                "blendState": {
+                  "targets": [
+                    {}
+                  ]
+                }
+              }
+            ],
+            [
+              {}
+            ],
+            [
+              [
+                [
+                  {},
+                  "mainTexture",
+                  6,
+                  0,
+                  "uRegionMap",
+                  6,
+                  1,
+                  "uNoiseMap",
+                  6,
+                  2
+                ]
+              ],
+              11
+            ]
+          ]
+        ],
+        0,
+        0,
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    ]
+  ]
+}

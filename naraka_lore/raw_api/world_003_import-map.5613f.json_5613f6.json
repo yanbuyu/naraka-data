@@ -1,0 +1,9 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/src/import-map.5613f.json",
+  "captured_at": "2026-12-11T18:32:34",
+  "data": {
+    "imports": {
+      "cc": "./../cocos-js/cc.e8468.js"
+    }
+  }
+}

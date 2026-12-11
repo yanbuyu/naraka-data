@@ -1,0 +1,893 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/0b/0b6cd761a.8d5b0.json",
+  "captured_at": "2026-12-11T18:32:43",
+  "data": [
+    1,
+    [
+      "1blJ6+n7lEvpWWZ9MfVlF9@6c48a",
+      "9bB9juXo5JhJOqoxlj0pw8@6c48a",
+      "b70BSBchtAjJ/wVyCxijIa"
+    ],
+    [
+      "uRegionMap",
+      "uNoiseMap",
+      "_effectAsset"
+    ],
+    [
+      [
+        "cc.Material",
+        [
+          "_name",
+          "_states",
+          "_defines",
+          "_props"
+        ],
+        0,
+        12
+      ],
+      [
+        "cc.EffectAsset",
+        [
+          "_name",
+          "shaders",
+          "techniques"
+        ],
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        [
+          [
+            0,
+            "regionInkwash",
+            [
+              {
+                "rasterizerState": {},
+                "depthStencilState": {},
+                "blendState": {
+                  "targets": [
+                    {}
+                  ]
+                }
+              }
+            ],
+            [
+              {
+                "USE_ALPHA_TEST": true
+              }
+            ],
+            [
+              [
+                [
+                  {
+                    "uWashRadius": 35,
+                    "uWashWidth": 0.5,
+                    "uWarpAmp": 0.35,
+                    "uWarpFreq": 4,
+                    "uNoiseStrength": 1.25,
+                    "uColorInnerR": 0.1333,
+                    "uColorInnerG": 0.1333,
+                    "uColorInnerB": 0.1686,
+                    "uColorInnerA": 1
+                  },
+                  "uRegionMap",
+                  6,
+                  0,
+                  "uNoiseMap",
+                  6,
+                  1
+                ]
+              ],
+              11
+            ]
+          ]
+        ],
+        0,
+        0,
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            "../resources/effects/region_inkwash",
+            [
+              {
+                "hash": 3789494862,
+                "name": "../resources/effects/region_inkwash|riwVS:vert|riwFS:frag",
+                "blocks": [
+                  {
+                    "name": "ALPHA_TEST_DATA",
+                    "stageFlags": 16,
+                    "binding": 0,
+                    "members": [
+                      {
+                        "name": "alphaThreshold",
+                        "type": 13,
+                        "count": 1
+                      }
+                    ],
+                    "defines": [
+                      "USE_ALPHA_TEST"
+                    ]
+                  },
+                  {
+                    "name": "Params",
+                    "stageFlags": 16,
+                    "binding": 1,
+                    "members": [
+                      {
+                        "name": "uHoveredRegion",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uPrevRegion",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWashRadius",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWashWidth",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarpAmp",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarpFreq",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uTime",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uNoiseStrength",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uColorInnerR",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uColorInnerG",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uColorInnerB",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uColorInnerA",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uInkOpacity",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uPrevOpacity",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uWarpStartTime",
+                        "type": 13,
+                        "count": 1
+                      },
+                      {
+                        "name": "uPrevWarpStartTime",
+                        "type": 13,
+                        "count": 1
+                      }
+                    ],
+                    "defines": []
+                  }
+                ],
+                "samplerTextures": [
+                  {
+                    "name": "uRegionMap",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 2,
+                    "defines": []
+                  },
+                  {
+                    "name": "uNoiseMap",
+                    "type": 28,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "binding": 3,
+                    "defines": []
+                  }
+                ],
+                "samplers": [],
+                "textures": [],
+                "buffers": [],
+                "images": [],
+                "subpassInputs": [],
+                "attributes": [
+                  {
+                    "name": "a_position",
+                    "format": 32,
+                    "location": 0,
+                    "defines": []
+                  },
+                  {
+                    "name": "a_texCoord",
+                    "format": 21,
+                    "location": 1,
+                    "defines": []
+                  }
+                ],
+                "fragColors": [
+                  {
+                    "name": "cc_FragColor",
+                    "typename": "vec4",
+                    "type": 16,
+                    "count": 1,
+                    "stageFlags": 16,
+                    "location": 0,
+                    "defines": []
+                  }
+                ],
+                "descriptors": [
+                  {
+                    "rate": 0,
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "local"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matWorld",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matWorldIT",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_lightingMapUVParam",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_localShadowBias",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData1",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_reflectionProbeBlendData2",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 1,
+                    "blocks": [
+                      {
+                        "name": "ALPHA_TEST_DATA",
+                        "stageFlags": 16,
+                        "binding": 0,
+                        "members": [
+                          {
+                            "name": "alphaThreshold",
+                            "type": 13,
+                            "count": 1
+                          }
+                        ],
+                        "defines": [
+                          "USE_ALPHA_TEST"
+                        ]
+                      },
+                      {
+                        "name": "Params",
+                        "stageFlags": 16,
+                        "binding": 1,
+                        "members": [
+                          {
+                            "name": "uHoveredRegion",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uPrevRegion",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWashRadius",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWashWidth",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarpAmp",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarpFreq",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uTime",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uNoiseStrength",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uColorInnerR",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uColorInnerG",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uColorInnerB",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uColorInnerA",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uInkOpacity",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uPrevOpacity",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uWarpStartTime",
+                            "type": 13,
+                            "count": 1
+                          },
+                          {
+                            "name": "uPrevWarpStartTime",
+                            "type": 13,
+                            "count": 1
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [
+                      {
+                        "name": "uRegionMap",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 2,
+                        "defines": []
+                      },
+                      {
+                        "name": "uNoiseMap",
+                        "type": 28,
+                        "count": 1,
+                        "stageFlags": 16,
+                        "binding": 3,
+                        "defines": []
+                      }
+                    ],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 2,
+                    "blocks": [],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  },
+                  {
+                    "rate": 3,
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_time",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_screenSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nativeSize",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_probeInfo",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_debug_view_mode",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "stageFlags": 1,
+                        "tags": {
+                          "builtin": "global"
+                        },
+                        "members": [
+                          {
+                            "name": "cc_matView",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProj",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_matViewProjInv",
+                            "typename": "mat4",
+                            "type": 25,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_cameraPos",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "highp "
+                          },
+                          {
+                            "name": "cc_surfaceTransform",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_screenScale",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_exposure",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitDir",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_mainLitColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientSky",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_ambientGround",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogColor",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogBase",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_fogAdd",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_nearFar",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          },
+                          {
+                            "name": "cc_viewPort",
+                            "typename": "vec4",
+                            "type": 16,
+                            "count": 1,
+                            "precision": "mediump "
+                          }
+                        ],
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "samplers": [],
+                    "textures": [],
+                    "buffers": [],
+                    "images": [],
+                    "subpassInputs": []
+                  }
+                ],
+                "glsl3": {
+                  "vert": "\nprecision highp float;\nlayout(std140) uniform CCGlobal {\n  highp   vec4 cc_time;\n  mediump vec4 cc_screenSize;\n  mediump vec4 cc_nativeSize;\n  mediump vec4 cc_probeInfo;\n  mediump vec4 cc_debug_view_mode;\n};\nlayout(std140) uniform CCCamera {\n  highp   mat4 cc_matView;\n  highp   mat4 cc_matViewInv;\n  highp   mat4 cc_matProj;\n  highp   mat4 cc_matProjInv;\n  highp   mat4 cc_matViewProj;\n  highp   mat4 cc_matViewProjInv;\n  highp   vec4 cc_cameraPos;\n  mediump vec4 cc_surfaceTransform;\n  mediump vec4 cc_screenScale;\n  mediump vec4 cc_exposure;\n  mediump vec4 cc_mainLitDir;\n  mediump vec4 cc_mainLitColor;\n  mediump vec4 cc_ambientSky;\n  mediump vec4 cc_ambientGround;\n  mediump vec4 cc_fogColor;\n  mediump vec4 cc_fogBase;\n  mediump vec4 cc_fogAdd;\n  mediump vec4 cc_nearFar;\n  mediump vec4 cc_viewPort;\n};\nlayout(std140) uniform CCLocal {\n  highp mat4 cc_matWorld;\n  highp mat4 cc_matWorldIT;\n  highp vec4 cc_lightingMapUVParam;\n  highp vec4 cc_localShadowBias;\n  highp vec4 cc_reflectionProbeData1;\n  highp vec4 cc_reflectionProbeData2;\n  highp vec4 cc_reflectionProbeBlendData1;\n  highp vec4 cc_reflectionProbeBlendData2;\n};\nin vec3 a_position;\nin vec2 a_texCoord;\nout vec2 v_uv;\nvec4 vert () {\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * vec4(a_position, 1.0));\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n  layout(std140) uniform ALPHA_TEST_DATA {\n    float alphaThreshold;\n  };\n#endif\nin vec2 v_uv;\nuniform sampler2D uRegionMap;\nuniform sampler2D uNoiseMap;\nlayout(std140) uniform Params {\n  float uHoveredRegion;\n  float uPrevRegion;\n  float uWashRadius;\n  float uWashWidth;\n  float uWarpAmp;\n  float uWarpFreq;\n  float uTime;\n  float uNoiseStrength;\n  float uColorInnerR;\n  float uColorInnerG;\n  float uColorInnerB;\n  float uColorInnerA;\n  float uInkOpacity;\n  float uPrevOpacity;\n  float uWarpStartTime;\n  float uPrevWarpStartTime;\n};\nfloat quantize(float r) {\n  if (r < 40.0)  return 0.0;\n  if (r < 80.0)  return 1.0;\n  if (r < 110.0) return 2.0;\n  if (r < 140.0) return 3.0;\n  if (r < 160.0) return 4.0;\n  if (r < 190.0) return 5.0;\n  if (r < 210.0) return 6.0;\n  if (r < 240.0) return 7.0;\n  return 8.0;\n}\nfloat confirmWeight(vec2 uv, vec2 px, float region) {\n  float c = 0.0;\n  for (int cx = -1; cx <= 1; cx++) {\n  for (int cy = -1; cy <= 1; cy++) {\n      float nid = quantize(texture(uRegionMap,\n          uv + vec2(float(cx)*px.x, float(cy)*px.y)).r * 255.0);\n      if (nid == region) c += 1.0;\n  }}\n  if (c < 5.0) return 0.0;\n  return c / 9.0;\n}\nvec4 frag () {\n  if (uHoveredRegion < 0.5 && uPrevRegion < 0.5) { return vec4(0.0); }\n  float id = quantize(texture(uRegionMap, v_uv).r * 255.0);\n  if (id > 0.5) { return vec4(0.0); }\n  float localT = max(uTime - uWarpStartTime, 0.0);\n  float tEff = uTime * 3.0 + 7.0 * (1.0 - exp(-3.0 * localT));\n  float expandCurr = max(0.08, 1.0 - exp(-7.0 * localT));\n  float localTPrev = max(uTime - uPrevWarpStartTime, 0.0);\n  float tEffPrev = uTime * 3.0 + 7.0 * (1.0 - exp(-3.0 * localTPrev));\n  float expandPrev = max(0.08, 1.0 - exp(-7.0 * localTPrev));\n  vec2 goCurr = vec2(uWashRadius * expandCurr / 1280.0, uWashRadius * expandCurr / 720.0);\n  vec2 goPrev = vec2(uWashRadius * expandPrev / 1280.0, uWashRadius * expandPrev / 720.0);\n  vec2 px = vec2(2.0 / 1280.0, 2.0 / 720.0);\n  vec2 warpCurr = vec2(0.0);\n  vec2 warpPrev = vec2(0.0);\n  float wa = uWarpAmp, wf = uWarpFreq;\n  warpCurr += (texture(uNoiseMap, v_uv * wf + tEff * 0.012).rg - 0.5) * wa;\n  warpPrev += (texture(uNoiseMap, v_uv * wf + tEffPrev * 0.012).rg - 0.5) * wa;\n  wa *= 0.5; wf *= 2.3;\n  warpCurr += (texture(uNoiseMap, v_uv * wf - tEff * 0.008).rg - 0.5) * wa;\n  warpPrev += (texture(uNoiseMap, v_uv * wf - tEffPrev * 0.008).rg - 0.5) * wa;\n  wa *= 0.5; wf *= 2.1;\n  warpCurr += (texture(uNoiseMap, v_uv * wf + tEff * 0.015).rg - 0.5) * wa;\n  warpPrev += (texture(uNoiseMap, v_uv * wf + tEffPrev * 0.015).rg - 0.5) * wa;\n  float insideCurr = 0.0, insidePrev = 0.0;\n  for (int dx = -1; dx <= 1; dx++) {\n  for (int dy = -1; dy <= 1; dy++) {\n      vec2 jitter = vec2(float(dx) * 0.003, float(dy) * 0.003);\n      vec2 baseC = v_uv + vec2(float(dx) * goCurr.x, float(dy) * goCurr.y);\n      vec2 wsuvC = baseC + warpCurr * 0.06 + jitter;\n      float ridC = quantize(texture(uRegionMap, wsuvC).r * 255.0);\n      if (ridC == uHoveredRegion) {\n          insideCurr += confirmWeight(wsuvC, px, uHoveredRegion);\n      }\n      if (uPrevRegion > 0.5) {\n          vec2 baseP = v_uv + vec2(float(dx) * goPrev.x, float(dy) * goPrev.y);\n          vec2 wsuvP = baseP + warpPrev * 0.06 + jitter;\n          float ridP = quantize(texture(uRegionMap, wsuvP).r * 255.0);\n          if (ridP == uPrevRegion) {\n              insidePrev += confirmWeight(wsuvP, px, uPrevRegion);\n          }\n      }\n  }}\n  if (insideCurr < 0.5 && insidePrev < 0.5) { return vec4(0.0); }\n  float mask = smoothstep(0.0, uWashWidth, insideCurr / 9.0) * uInkOpacity\n             + smoothstep(0.0, uWashWidth, insidePrev / 9.0) * uPrevOpacity;\n  mask = clamp(mask, 0.0, 1.0);\n  float edgeMask = clamp(mask * (1.0 - mask) * 4.0, 0.0, 1.0);\n  float rough = (texture(uNoiseMap, v_uv * 15.0 + tEff * 0.005).r - 0.5)\n              * min(uNoiseStrength, 1.0) * 0.12 * edgeMask;\n  mask = clamp(mask + rough, 0.0, 1.0);\n  vec3 ink = vec3(uColorInnerR, uColorInnerG, uColorInnerB);\n  float a = mask * uColorInnerA;\n  return vec4(ink * a, a);\n}\nlayout(location = 0) out vec4 cc_FragColor;\nvoid main() { cc_FragColor = frag(); }"
+                },
+                "glsl1": {
+                  "vert": "\nprecision highp float;\nuniform highp mat4 cc_matViewProj;\nuniform highp mat4 cc_matWorld;\nattribute vec3 a_position;\nattribute vec2 a_texCoord;\nvarying vec2 v_uv;\nvec4 vert () {\n  v_uv = a_texCoord;\n  return cc_matViewProj * (cc_matWorld * vec4(a_position, 1.0));\n}\nvoid main() { gl_Position = vert(); }",
+                  "frag": "\nprecision highp float;\n#if USE_ALPHA_TEST\n#endif\nvarying vec2 v_uv;\nuniform sampler2D uRegionMap;\nuniform sampler2D uNoiseMap;\n   uniform float uHoveredRegion;\n   uniform float uPrevRegion;\n   uniform float uWashRadius;\n   uniform float uWashWidth;\n   uniform float uWarpAmp;\n   uniform float uWarpFreq;\n   uniform float uTime;\n   uniform float uNoiseStrength;\n   uniform float uColorInnerR;\n   uniform float uColorInnerG;\n   uniform float uColorInnerB;\n   uniform float uColorInnerA;\n   uniform float uInkOpacity;\n   uniform float uPrevOpacity;\n   uniform float uWarpStartTime;\n   uniform float uPrevWarpStartTime;\nfloat quantize(float r) {\n  if (r < 40.0)  return 0.0;\n  if (r < 80.0)  return 1.0;\n  if (r < 110.0) return 2.0;\n  if (r < 140.0) return 3.0;\n  if (r < 160.0) return 4.0;\n  if (r < 190.0) return 5.0;\n  if (r < 210.0) return 6.0;\n  if (r < 240.0) return 7.0;\n  return 8.0;\n}\nfloat confirmWeight(vec2 uv, vec2 px, float region) {\n  float c = 0.0;\n  for (int cx = -1; cx <= 1; cx++) {\n  for (int cy = -1; cy <= 1; cy++) {\n      float nid = quantize(texture2D(uRegionMap,\n          uv + vec2(float(cx)*px.x, float(cy)*px.y)).r * 255.0);\n      if (nid == region) c += 1.0;\n  }}\n  if (c < 5.0) return 0.0;\n  return c / 9.0;\n}\nvec4 frag () {\n  if (uHoveredRegion < 0.5 && uPrevRegion < 0.5) { return vec4(0.0); }\n  float id = quantize(texture2D(uRegionMap, v_uv).r * 255.0);\n  if (id > 0.5) { return vec4(0.0); }\n  float localT = max(uTime - uWarpStartTime, 0.0);\n  float tEff = uTime * 3.0 + 7.0 * (1.0 - exp(-3.0 * localT));\n  float expandCurr = max(0.08, 1.0 - exp(-7.0 * localT));\n  float localTPrev = max(uTime - uPrevWarpStartTime, 0.0);\n  float tEffPrev = uTime * 3.0 + 7.0 * (1.0 - exp(-3.0 * localTPrev));\n  float expandPrev = max(0.08, 1.0 - exp(-7.0 * localTPrev));\n  vec2 goCurr = vec2(uWashRadius * expandCurr / 1280.0, uWashRadius * expandCurr / 720.0);\n  vec2 goPrev = vec2(uWashRadius * expandPrev / 1280.0, uWashRadius * expandPrev / 720.0);\n  vec2 px = vec2(2.0 / 1280.0, 2.0 / 720.0);\n  vec2 warpCurr = vec2(0.0);\n  vec2 warpPrev = vec2(0.0);\n  float wa = uWarpAmp, wf = uWarpFreq;\n  warpCurr += (texture2D(uNoiseMap, v_uv * wf + tEff * 0.012).rg - 0.5) * wa;\n  warpPrev += (texture2D(uNoiseMap, v_uv * wf + tEffPrev * 0.012).rg - 0.5) * wa;\n  wa *= 0.5; wf *= 2.3;\n  warpCurr += (texture2D(uNoiseMap, v_uv * wf - tEff * 0.008).rg - 0.5) * wa;\n  warpPrev += (texture2D(uNoiseMap, v_uv * wf - tEffPrev * 0.008).rg - 0.5) * wa;\n  wa *= 0.5; wf *= 2.1;\n  warpCurr += (texture2D(uNoiseMap, v_uv * wf + tEff * 0.015).rg - 0.5) * wa;\n  warpPrev += (texture2D(uNoiseMap, v_uv * wf + tEffPrev * 0.015).rg - 0.5) * wa;\n  float insideCurr = 0.0, insidePrev = 0.0;\n  for (int dx = -1; dx <= 1; dx++) {\n  for (int dy = -1; dy <= 1; dy++) {\n      vec2 jitter = vec2(float(dx) * 0.003, float(dy) * 0.003);\n      vec2 baseC = v_uv + vec2(float(dx) * goCurr.x, float(dy) * goCurr.y);\n      vec2 wsuvC = baseC + warpCurr * 0.06 + jitter;\n      float ridC = quantize(texture2D(uRegionMap, wsuvC).r * 255.0);\n      if (ridC == uHoveredRegion) {\n          insideCurr += confirmWeight(wsuvC, px, uHoveredRegion);\n      }\n      if (uPrevRegion > 0.5) {\n          vec2 baseP = v_uv + vec2(float(dx) * goPrev.x, float(dy) * goPrev.y);\n          vec2 wsuvP = baseP + warpPrev * 0.06 + jitter;\n          float ridP = quantize(texture2D(uRegionMap, wsuvP).r * 255.0);\n          if (ridP == uPrevRegion) {\n              insidePrev += confirmWeight(wsuvP, px, uPrevRegion);\n          }\n      }\n  }}\n  if (insideCurr < 0.5 && insidePrev < 0.5) { return vec4(0.0); }\n  float mask = smoothstep(0.0, uWashWidth, insideCurr / 9.0) * uInkOpacity\n             + smoothstep(0.0, uWashWidth, insidePrev / 9.0) * uPrevOpacity;\n  mask = clamp(mask, 0.0, 1.0);\n  float edgeMask = clamp(mask * (1.0 - mask) * 4.0, 0.0, 1.0);\n  float rough = (texture2D(uNoiseMap, v_uv * 15.0 + tEff * 0.005).r - 0.5)\n              * min(uNoiseStrength, 1.0) * 0.12 * edgeMask;\n  mask = clamp(mask + rough, 0.0, 1.0);\n  vec3 ink = vec3(uColorInnerR, uColorInnerG, uColorInnerB);\n  float a = mask * uColorInnerA;\n  return vec4(ink * a, a);\n}\nvoid main() { gl_FragColor = frag(); }"
+                },
+                "builtins": {
+                  "globals": {
+                    "blocks": [
+                      {
+                        "name": "CCGlobal",
+                        "defines": []
+                      },
+                      {
+                        "name": "CCCamera",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "locals": {
+                    "blocks": [
+                      {
+                        "name": "CCLocal",
+                        "defines": []
+                      }
+                    ],
+                    "samplerTextures": [],
+                    "buffers": [],
+                    "images": []
+                  },
+                  "statistics": {
+                    "CC_EFFECT_USED_VERTEX_UNIFORM_VECTORS": 56,
+                    "CC_EFFECT_USED_FRAGMENT_UNIFORM_VECTORS": 17
+                  }
+                },
+                "defines": [
+                  {
+                    "name": "USE_ALPHA_TEST",
+                    "type": "boolean"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "passes": [
+                  {
+                    "program": "../resources/effects/region_inkwash|riwVS:vert|riwFS:frag",
+                    "blendState": {
+                      "targets": [
+                        {
+                          "blend": true,
+                          "blendSrc": 1,
+                          "blendDst": 4,
+                          "blendSrcAlpha": 1,
+                          "blendDstAlpha": 4
+                        }
+                      ]
+                    },
+                    "rasterizerState": {
+                      "cullMode": 0
+                    },
+                    "depthStencilState": {
+                      "depthTest": true,
+                      "depthWrite": false
+                    },
+                    "properties": {
+                      "uRegionMap": {
+                        "value": "black",
+                        "type": 28
+                      },
+                      "uNoiseMap": {
+                        "value": "grey",
+                        "type": 28
+                      },
+                      "uHoveredRegion": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uPrevRegion": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uWashRadius": {
+                        "type": 13,
+                        "value": [
+                          60
+                        ]
+                      },
+                      "uWashWidth": {
+                        "type": 13,
+                        "value": [
+                          1.5
+                        ]
+                      },
+                      "uWarpAmp": {
+                        "type": 13,
+                        "value": [
+                          0.35
+                        ]
+                      },
+                      "uWarpFreq": {
+                        "type": 13,
+                        "value": [
+                          4
+                        ]
+                      },
+                      "uTime": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uNoiseStrength": {
+                        "type": 13,
+                        "value": [
+                          0.6
+                        ]
+                      },
+                      "uColorInnerR": {
+                        "type": 13,
+                        "value": [
+                          0.937
+                        ]
+                      },
+                      "uColorInnerG": {
+                        "type": 13,
+                        "value": [
+                          0.937
+                        ]
+                      },
+                      "uColorInnerB": {
+                        "type": 13,
+                        "value": [
+                          0.937
+                        ]
+                      },
+                      "uColorInnerA": {
+                        "type": 13,
+                        "value": [
+                          1
+                        ]
+                      },
+                      "uInkOpacity": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uPrevOpacity": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uWarpStartTime": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      },
+                      "uPrevWarpStartTime": {
+                        "type": 13,
+                        "value": [
+                          0
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          ]
+        ],
+        0,
+        0,
+        [],
+        [],
+        []
+      ]
+    ]
+  ]
+}

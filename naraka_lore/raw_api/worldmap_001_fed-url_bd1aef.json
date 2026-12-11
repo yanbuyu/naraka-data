@@ -1,0 +1,11 @@
+{
+  "source_url": "https://api-k8s.yjwujian.cn/yjwj-world-map-202607/ccc-table-conf/fed-url",
+  "captured_at": "2026-12-11T18:32:34",
+  "data": {
+    "code": 0,
+    "message": "成功",
+    "data": {
+      "fed_url": "https://yjwujian.res.netease.com/xt/manage/20261105/4efec3d7770c8042aa981f8be17509ad_1793848949670.json"
+    }
+  }
+}

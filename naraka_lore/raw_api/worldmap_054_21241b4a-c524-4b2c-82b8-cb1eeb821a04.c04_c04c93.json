@@ -1,0 +1,64 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/21/21241b4a-c524-4b2c-82b8-cb1eeb821a04.c04c9.json",
+  "captured_at": "2026-12-11T18:32:42",
+  "data": [
+    1,
+    0,
+    0,
+    [
+      [
+        "cc.JsonAsset",
+        [
+          "_name",
+          "json"
+        ],
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        "mojidiguo0805_in_map",
+        {
+          "sprite_mojidiguoshuchu_000_0000": "imgs/sprite_mojidiguoshuchu_000_0000.png",
+          "sprite_mojidiguoshuchu_000_0001": "imgs/sprite_mojidiguoshuchu_000_0001.png",
+          "sprite_mojidiguoshuchu_000_0002": "imgs/sprite_mojidiguoshuchu_000_0002.png",
+          "sprite_mojidiguoshuchu_000_0003": "imgs/sprite_mojidiguoshuchu_000_0003.png",
+          "sprite_mojidiguoshuchu_000_0004": "imgs/sprite_mojidiguoshuchu_000_0004.png",
+          "sprite_mojidiguoshuchu_000_0005": "imgs/sprite_mojidiguoshuchu_000_0005.png",
+          "sprite_mojidiguoshuchu_000_0006": "imgs/sprite_mojidiguoshuchu_000_0006.png",
+          "sprite_mojidiguoshuchu_000_0007": "imgs/sprite_mojidiguoshuchu_000_0007.png",
+          "sprite_mojidiguoshuchu_000_0008": "imgs/sprite_mojidiguoshuchu_000_0008.png",
+          "sprite_mojidiguoshuchu_000_0009": "imgs/sprite_mojidiguoshuchu_000_0009.png",
+          "sprite_mojidiguoshuchu_000_0010": "imgs/sprite_mojidiguoshuchu_000_0010.png",
+          "sprite_mojidiguoshuchu_000_0011": "imgs/sprite_mojidiguoshuchu_000_0011.png",
+          "sprite_mojidiguoshuchu_000_0012": "imgs/sprite_mojidiguoshuchu_000_0012.png",
+          "sprite_mojidiguoshuchu_000_0013": "imgs/sprite_mojidiguoshuchu_000_0013.png",
+          "sprite_mojidiguoshuchu_000_0014": "imgs/sprite_mojidiguoshuchu_000_0014.png",
+          "sprite_mojidiguoshuchu_000_0015": "imgs/sprite_mojidiguoshuchu_000_0015.png",
+          "sprite_mojidiguoshuchu_000_0016": "imgs/sprite_mojidiguoshuchu_000_0016.png",
+          "sprite_mojidiguoshuchu_000_0017": "imgs/sprite_mojidiguoshuchu_000_0017.png",
+          "sprite_mojidiguoshuchu_000_0018": "imgs/sprite_mojidiguoshuchu_000_0018.png",
+          "sprite_mojidiguoshuchu_000_0019": "imgs/sprite_mojidiguoshuchu_000_0019.png",
+          "sprite_mojidiguoshuchu_000_0020": "imgs/sprite_mojidiguoshuchu_000_0020.png",
+          "sprite_mojidiguoshuchu_000_0021": "imgs/sprite_mojidiguoshuchu_000_0021.png",
+          "sprite_mojidiguoshuchu_000_0022": "imgs/sprite_mojidiguoshuchu_000_0022.png",
+          "sprite_mojidiguoshuchu_000_0023": "imgs/sprite_mojidiguoshuchu_000_0023.png"
+        }
+      ]
+    ],
+    0,
+    0,
+    [],
+    [],
+    []
+  ]
+}

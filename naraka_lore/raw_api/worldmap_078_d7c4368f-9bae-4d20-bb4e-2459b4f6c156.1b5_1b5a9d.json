@@ -1,0 +1,109 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/d7/d7c4368f-9bae-4d20-bb4e-2459b4f6c156.1b5a9.json",
+  "captured_at": "2026-12-11T18:32:51",
+  "data": [
+    1,
+    [
+      "edD5Vaur1Kl4jm/Nkxfeap@6c48a",
+      "a3zQCfCrBCDZJ4uf2rk5u8"
+    ],
+    [
+      "mainTexture",
+      "_effectAsset"
+    ],
+    [
+      [
+        "cc.Material",
+        [
+          "_name",
+          "_states",
+          "_defines",
+          "_props"
+        ],
+        0,
+        12
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        "test",
+        [
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          },
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "USE_TEXTURE": true
+          },
+          {},
+          {}
+        ],
+        [
+          [
+            [
+              {},
+              "mainTexture",
+              6,
+              0
+            ],
+            {},
+            {}
+          ],
+          11,
+          0,
+          0
+        ]
+      ]
+    ],
+    0,
+    0,
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ]
+}

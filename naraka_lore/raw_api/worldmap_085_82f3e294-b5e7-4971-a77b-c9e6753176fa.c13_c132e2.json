@@ -1,0 +1,94 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/82/82f3e294-b5e7-4971-a77b-c9e6753176fa.c132e.json",
+  "captured_at": "2026-12-11T18:32:51",
+  "data": [
+    1,
+    [
+      "69CEp9tNZFOogp+WNW3zyw@6c48a",
+      "a8TBZUJuxFs6nIGTPq3Ct1@6c48a",
+      "d18uOktcZ4kKvN7xI0VniQ"
+    ],
+    [
+      "mainTexture",
+      "displacementMap",
+      "_effectAsset"
+    ],
+    [
+      [
+        "cc.Material",
+        [
+          "_name",
+          "_states",
+          "_defines",
+          "_props"
+        ],
+        0,
+        12
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        "matDepth6",
+        [
+          {
+            "rasterizerState": {},
+            "depthStencilState": {},
+            "blendState": {
+              "targets": [
+                {}
+              ]
+            }
+          }
+        ],
+        [
+          {}
+        ],
+        [
+          [
+            [
+              {
+                "displacementScale": 3,
+                "displacementBias": 1
+              },
+              "mainTexture",
+              6,
+              0,
+              "displacementMap",
+              6,
+              1
+            ]
+          ],
+          11
+        ]
+      ]
+    ],
+    0,
+    0,
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "source_url": "https://yjwujian.res.netease.com/pc/zt/20260703090345/keep_origin/remote/resources/import/08/08b4c8740.dc76a.json",
+  "captured_at": "2026-12-11T18:32:37",
+  "data": [
+    1,
+    [
+      "14ef7a330@6c48a"
+    ],
+    [
+      "_textureSource"
+    ],
+    [
+      "cc.SpriteFrame",
+      "cc.SpriteAtlas"
+    ],
+    0,
+    [
+      [
+        [
+          {
+            "name": "t6",
+            "rect": {
+              "x": 3,
+              "y": 327,
+              "width": 108,
+              "height": 195
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 108,
+              "height": 195
+            },
+            "rotated": true,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t1",
+            "rect": {
+              "x": 144,
+              "y": 576,
+              "width": 96,
+              "height": 162
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 96,
+              "height": 162
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "tip",
+            "rect": {
+              "x": 167,
+              "y": 441,
+              "width": 23,
+              "height": 83
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 23,
+              "height": 83
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t2",
+            "rect": {
+              "x": 204,
+              "y": 327,
+              "width": 47,
+              "height": 86
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 47,
+              "height": 86
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t5",
+            "rect": {
+              "x": 3,
+              "y": 842,
+              "width": 110,
+              "height": 122
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 110,
+              "height": 122
+            },
+            "rotated": true,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "main-auto-atlas",
+            "spriteFrames": [
+              "t7",
+              "d8gB3GSghBiaIPFi/H313w@f9941",
+              "t6",
+              "37xhzqlf1CyIlEvWeCyh8n@f9941",
+              "t2",
+              "617N8bbT1Ow6gxwm3E0Lzb@f9941",
+              "t8",
+              "c7tMjuLBZAkpdFqPu/z4SG@f9941",
+              "t4",
+              "d2oO5tqlhNlKDdb9J5dmWH@f9941",
+              "tip",
+              "44W0Q/pwpLZpSU/xZ0MOGg@f9941",
+              "mask",
+              "f8pv8utq1HkL+xWmkB+a5H@f9941",
+              "t1",
+              "414eIb+H1OmaILKO9TpmMP@f9941",
+              "Property 1=Variant25",
+              "c8Q8cukvREVZrkT8chtJ/y@f9941",
+              "t3",
+              "b2VOOOS1BH7IaNGSU6KEXt@f9941",
+              "t5",
+              "75eebFgklBYrMs2u33/IHT@f9941"
+            ]
+          }
+        ],
+        [
+          1
+        ],
+        0,
+        [],
+        [],
+        []
+      ],
+      [
+        [
+          {
+            "name": "t3",
+            "rect": {
+              "x": 134,
+              "y": 744,
+              "width": 95,
+              "height": 157
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 95,
+              "height": 157
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t8",
+            "rect": {
+              "x": 204,
+              "y": 419,
+              "width": 45,
+              "height": 68
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 45,
+              "height": 68
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "Property 1=Variant25",
+            "rect": {
+              "x": 3,
+              "y": 711,
+              "width": 125,
+              "height": 125
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 125,
+              "height": 125
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t4",
+            "rect": {
+              "x": 3,
+              "y": 441,
+              "width": 129,
+              "height": 158
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 129,
+              "height": 158
+            },
+            "rotated": true,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "t7",
+            "rect": {
+              "x": 3,
+              "y": 3,
+              "width": 241,
+              "height": 318
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 241,
+              "height": 318
+            },
+            "rotated": false,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        [
+          {
+            "name": "mask",
+            "rect": {
+              "x": 3,
+              "y": 576,
+              "width": 129,
+              "height": 135
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "originalSize": {
+              "width": 129,
+              "height": 137
+            },
+            "rotated": true,
+            "capInsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "packable": true,
+            "pixelsToUnit": 100,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "meshType": 0
+          }
+        ],
+        [
+          0
+        ],
+        0,
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    ]
+  ]
+}
