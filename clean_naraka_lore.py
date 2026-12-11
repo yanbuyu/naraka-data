@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-《永劫无间》世界观数据一次性清洗脚本（精细结构化 + 离线自包含 + 去重插图版）
+《永劫无间》世界观数据一次性清洗脚本（标准 Markdown 相对超链接 + 离线自包含版）
 
 功能：
   1. 自动从 naraka_lore/raw_api/ 读取核心世界观 JSON（忽略 Cocos 引擎冗余文件）。
@@ -9,11 +9,11 @@
      - 彻底剔除官网顶部导航栏与分享按钮噪音；
      - 自动抽取结构化属性（年龄、出生地、身份、喜好食物、讨厌食物、爱好、讨厌、CV）；
      - 自动拆分编号语音台词（01~NN）与长篇背景故事；
-     - 合并至英雄 Markdown 档案并自动添加 [[双链]]。
-  3. 自动对场景图与本地图片做 MD5 去重，并将本地图片复制到 naraka_lore_cleaned/assets/：
-     - 00_总览与人物关系网.md 插入世界大地图全景及去重后的官网场景图集；
-     - 02_势力与地理/<地区名>.md 仅在存在专属区域地图或标题明确匹配时插入对应图片，避免误挂。
-  4. 输出 Obsidian / Notion 友好的知识库与纯净结构化 JSON（naraka_world_clean.json）。
+     - 自动将正文中出现的英雄与地区替换为通用标准 Markdown 相对路径超链接
+       （如 [月轮国](./月轮国.md)、[季沧海](../01_英雄档案/季沧海.md)），兼容 Obsidian、
+       Typora、VS Code、GitHub 等所有 Markdown 阅读器。
+  3. 自动对场景图做 MD5 去重，并将全部本地图片同步至 naraka_lore_cleaned/assets/。
+  4. 输出完整知识库与纯净结构化 JSON（naraka_world_clean.json）。
 
 用法：
   python clean_naraka_lore.py --in ./naraka_lore --out ./naraka_lore_cleaned
@@ -22,6 +22,7 @@
 import argparse
 import hashlib
 import json
+import posixpath
 import re
 import shutil
 from collections import defaultdict
@@ -90,7 +91,6 @@ def load_hero_bios(raw_dir: Path) -> Dict[str, Dict[str, Any]]:
 
 
 def load_deduped_scene_images(raw_dir: Path, dst_assets: Path) -> List[Dict[str, str]]:
-    """加载场景图并按文件内容 MD5 去重，避免重复图多次插入。"""
     scenes_path = raw_dir / "raw_scene_images.json"
     if not scenes_path.is_file():
         return []
@@ -122,21 +122,45 @@ def safe_name(text: str) -> str:
     return re.sub(r'[\\/:*?"<>|\s]+', "_", text).strip("_") or "未命名"
 
 
-def add_wikilinks(text: str, entities: List[str], self_name: str = "") -> str:
+def make_md_link(
+    entity_name: str,
+    entity_paths: Dict[str, str],
+    current_dir: str,
+) -> str:
+    """生成跨编辑器通用的标准 Markdown 相对路径超链接。"""
+    target_rel = entity_paths.get(entity_name)
+    if not target_rel:
+        return entity_name
+    rel = posixpath.relpath(target_rel, start=current_dir or ".")
+    if not rel.startswith("."):
+        rel = f"./{rel}"
+    return f"[{entity_name}]({rel})"
+
+
+def add_md_links(
+    text: str,
+    entity_paths: Dict[str, str],
+    current_dir: str,
+    self_name: str = "",
+) -> str:
+    """为正文中的核心实体名称自动添加标准 Markdown 相对路径超链接。"""
     if not text:
         return ""
     sorted_entities = sorted(
-        {e for e in entities if e and len(e) >= 2 and e != self_name},
+        {e for e in entity_paths if e and len(e) >= 2 and e != self_name},
         key=len,
         reverse=True,
     )
     if not sorted_entities:
         return text
 
+    # 匹配尚未被 [...] 包裹的实体词，避免嵌套链接
     pattern = re.compile(
-        r"(?<!\[\[)(" + "|".join(re.escape(e) for e in sorted_entities) + r")(?!\]\])"
+        r"(?<!\[)(" + "|".join(re.escape(e) for e in sorted_entities) + r")(?!\])"
     )
-    return pattern.sub(r"[[\1]]", text)
+    return pattern.sub(
+        lambda m: make_md_link(m.group(1), entity_paths, current_dir), text
+    )
 
 
 def parse_raw_bio_block(raw_bio: str) -> Dict[str, Any]:
@@ -226,11 +250,15 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
         rid: (r.get("name") or rid).strip() for rid, r in regions.items()
     }
 
-    link_entities: List[str] = [
-        (h.get("name") or "").strip()
-        for h in heroes.values()
-        if (h.get("name") or "").strip()
-    ] + [r for r in region_name_by_id.values() if r]
+    # 建立实体名称 -> 相对于输出根目录的路径映射（用于生成标准相对超链接）
+    entity_paths: Dict[str, str] = {}
+    for h in heroes.values():
+        h_name = (h.get("name") or "").strip()
+        if h_name:
+            entity_paths[h_name] = f"01_英雄档案/{safe_name(h_name)}.md"
+    for r_name in region_name_by_id.values():
+        if r_name:
+            entity_paths[r_name] = f"02_势力与地理/{safe_name(r_name)}.md"
 
     subs_by_region: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     subs_by_hero: Dict[str, List[Tuple[str, str]]] = defaultdict(list)
@@ -284,14 +312,17 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
             target_id = rel.get("heroId", "")
             rel_type = (rel.get("name") or "关联").strip()
             target_name = hero_name_by_id.get(target_id, target_id)
-            target_link = (
-                f"[[{target_name}]]" if target_name != "未知英雄" else target_name
-            )
-            rel_lines.append(f"- **{rel_type}**：{target_link}")
-            relation_rows.append(f"| [[{name}]] | {rel_type} | {target_link} |")
+            target_link_hero = make_md_link(target_name, entity_paths, "01_英雄档案")
+            target_link_root = make_md_link(target_name, entity_paths, ".")
+            self_link_root = make_md_link(name, entity_paths, ".")
+            rel_lines.append(f"- **{rel_type}**：{target_link_hero}")
+            relation_rows.append(f"| {self_link_root} | {rel_type} | {target_link_root} |")
 
         linked_places = subs_by_hero.get(hid, [])
-        place_lines = [f"- [[{r_name}]] · {s_name}" for r_name, s_name in linked_places]
+        place_lines = [
+            f"- {make_md_link(r_name, entity_paths, '01_英雄档案')} · {s_name}"
+            for r_name, s_name in linked_places
+        ]
 
         fm_lines = [
             "---",
@@ -326,20 +357,18 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
 
         body_parts.append("## 基础档案\n")
         body_parts.append(
-            f"- **所属势力/地区**：[[{country}]]"
-            if country in region_name_by_id.values()
-            else f"- **所属势力/地区**：{country}"
+            f"- **所属势力/地区**：{make_md_link(country, entity_paths, '01_英雄档案')}"
         )
         for cn_key in PROFILE_KEY_MAP:
             if cn_key in profile:
-                val = add_wikilinks(profile[cn_key], link_entities, name)
+                val = add_md_links(profile[cn_key], entity_paths, "01_英雄档案", name)
                 body_parts.append(f"- **{cn_key}**：{val}")
         if url:
             body_parts.append(f"- **官方传记页**：[查看官网页面]({url})")
 
         if story:
             body_parts.append(
-                f"\n## 人物传记与背景故事\n\n{add_wikilinks(story, link_entities, name)}"
+                f"\n## 人物传记与背景故事\n\n{add_md_links(story, entity_paths, '01_英雄档案', name)}"
             )
         else:
             body_parts.append(
@@ -397,7 +426,7 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
             }
         )
 
-    # 2. 导出势力与地理（仅在有专属区域地图或标题明确匹配时插图）
+    # 2. 导出势力与地理
     region_count = 0
     sub_count = 0
     region_summary_rows: List[str] = []
@@ -408,18 +437,26 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
         r_name = (r.get("name") or rid).strip()
         region_count += 1
         desc = (r.get("desc") or "").strip()
-        r_heroes = [
-            f"[[{hero_name_by_id[x.strip()]}]]"
+
+        r_hero_names = [
+            hero_name_by_id[x.strip()]
             for x in (r.get("hero_ids") or "").split(",")
             if x.strip() in hero_name_by_id
             and hero_name_by_id[x.strip()] != "未知英雄"
         ]
+        r_heroes_in_region = [
+            make_md_link(hn, entity_paths, "02_势力与地理") for hn in r_hero_names
+        ]
+        r_heroes_in_root = [
+            make_md_link(hn, entity_paths, ".") for hn in r_hero_names
+        ]
+
         subs = sorted(subs_by_region.get(rid, []), key=lambda s: s.get("id", 0))
         sub_count += len(subs)
         sub_names = [(s.get("name") or "").strip() for s in subs if (s.get("name") or "").strip()]
 
         region_summary_rows.append(
-            f"| [[{r_name}]] | {len(subs)} | {'、'.join(r_heroes) if r_heroes else '暂无'} |"
+            f"| {make_md_link(r_name, entity_paths, '.')} | {len(subs)} | {'、'.join(r_heroes_in_root) if r_heroes_in_root else '暂无'} |"
         )
 
         region_map_file = ""
@@ -429,7 +466,6 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
                 region_map_file = cand
                 break
 
-        # 仅当场景图标题明确包含地区名或子地点名时才归属到该地区（避免侧边栏词污染）
         region_scenes: List[Dict[str, str]] = []
         keywords = [r_name] + sub_names
         for sc in scene_images:
@@ -455,10 +491,14 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
         if region_map_file:
             lines.append(f"![{r_name}地图](../assets/{region_map_file})\n")
 
-        if r_heroes:
-            lines.append(f"**关联英雄**：{'、'.join(r_heroes)}\n")
+        if r_heroes_in_region:
+            lines.append(f"**关联英雄**：{'、'.join(r_heroes_in_region)}\n")
         lines.append("## 区域起源与背景设定\n")
-        lines.append(add_wikilinks(desc, link_entities, r_name) if desc else "暂无描述。")
+        lines.append(
+            add_md_links(desc, entity_paths, "02_势力与地理", r_name)
+            if desc
+            else "暂无描述。"
+        )
 
         if region_scenes:
             lines.append("\n## 场景视觉参考\n")
@@ -471,7 +511,7 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
                 s_name = (s.get("name") or "").strip()
                 s_desc = (s.get("desc") or s.get("hover_desc") or "").strip()
                 s_heroes = [
-                    f"[[{hero_name_by_id[x.strip()]}]]"
+                    make_md_link(hero_name_by_id[x.strip()], entity_paths, "02_势力与地理")
                     for x in (s.get("hero_ids") or "").split(",")
                     if x.strip() in hero_name_by_id
                     and hero_name_by_id[x.strip()] != "未知英雄"
@@ -480,12 +520,14 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
                 if s_heroes:
                     lines.append(f"- **关联英雄**：{'、'.join(s_heroes)}")
                 if s_desc:
-                    lines.append(f"\n{add_wikilinks(s_desc, link_entities, r_name)}\n")
+                    lines.append(
+                        f"\n{add_md_links(s_desc, entity_paths, '02_势力与地理', r_name)}\n"
+                    )
 
         out_file = dir_regions / f"{safe_name(r_name)}.md"
         out_file.write_text(fm + "\n".join(lines) + "\n", encoding="utf-8")
 
-    # 3. 导出总览与关系总表（附大地图全景及去重后的官网场景图集）
+    # 3. 导出总览与关系总表
     unmatched_scenes = [
         sc for sc in scene_images if sc.get("file") not in matched_scene_files
     ]
@@ -573,7 +615,7 @@ def clean_world_data(raw_dir: Path, out_dir: Path) -> Dict[str, int]:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="清洗《永劫无间》爬虫数据（精细结构化+去重插图版）")
+    parser = argparse.ArgumentParser(description="清洗《永劫无间》爬虫数据（标准相对链接版）")
     parser.add_argument("--in", dest="in_dir", default="./naraka_lore", help="原始爬虫目录")
     parser.add_argument(
         "--out", dest="out_dir", default="./naraka_lore_cleaned", help="清洗后输出目录"
